@@ -34,4 +34,4 @@ Planning content. Code has not started.
 
 ## About this project
 
-I'm building this site
+I'm building this site to share my knowledge of the internet and cyber awareness and also to learn the full process of making a website: content, design, HTML, CSS, TypeScript, hosting and security
