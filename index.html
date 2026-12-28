@@ -9,57 +9,73 @@
   </head>
   <body>
     <header>
-      <a href="index.html">CyberWare</a>
-      <nav aria-label="Main">
-        <ul>
-          <li><a href="learn.html">Learn</a></li>
-          <li><a href="myths.html">Myths and Truths</a></li>
-          <li><a href="help.html">Get Help</a></li>
-          <li><a href="about.html">About</a></li>
-        </ul>
-      </nav>
+      <details class="menu">
+        <summary aria-label="Menu">&#9776;</summary>
+        <nav aria-label="Main">
+          <ul>
+            <li><a href="learn.html">Learn</a></li>
+            <li><a href="myths.html">Myths and Truths</a></li>
+            <li><a href="help.html">Get Help</a></li>
+            <li><a href="about.html">About</a></li>
+          </ul>
+        </nav>
+      </details>
+      <a class="brand" href="index.html">CyberWare</a>
+      <a class="button button-dark" href="help.html">Get help</a>
     </header>
 
     <main>
-      <section>
-        <h1>Stay safe online. Help your family do the same.</h1>
-        <p>Short, practical lessons on how the internet works, how to protect your accounts, and how to stay alert.</p>
-        <p><a href="learn.html">Start learning</a></p>
-        <p><a href="help.html">Need help now?</a></p>
-      </section>
+      <h1>Stay safe online. Help your family do the same.</h1>
+      <p class="muted">Short, practical lessons on how the internet works, how to protect your accounts, and how to stay alert.</p>
+      <a class="button button-dark" href="learn.html">Start learning</a>
+      <a class="button" href="myths.html">Myths and Truths</a>
 
-      <section aria-labelledby="learn-heading">
-        <h2 id="learn-heading">Learn</h2>
-        <ul>
+      <section aria-labelledby="topics-heading">
+        <h2 id="topics-heading">Choose a topic</h2>
+        <ul class="topics">
           <li>
-            <h3><a href="learn.html#internet">How the Internet Works</a></h3>
-            <p>What happens when you open a website, and where your data goes.</p>
+            <a class="topic" href="learn.html#internet">
+              <span class="muted">1</span>
+              <h3>How the Internet Works</h3>
+              <span class="count muted">6 lessons</span>
+            </a>
           </li>
           <li>
-            <h3><a href="learn.html#footprint">Your Digital Footprint</a></h3>
-            <p>What you leave behind when you post, click and browse.</p>
+            <a class="topic" href="learn.html#footprint">
+              <span class="muted">2</span>
+              <h3>Your Digital Footprint</h3>
+              <span class="count muted">4 lessons</span>
+            </a>
           </li>
           <li>
-            <h3><a href="learn.html#protect">Protect Accounts and Devices</a></h3>
-            <p>Strong passwords, two-step verification and safer phones.</p>
+            <a class="topic" href="learn.html#protect">
+              <span class="muted">3</span>
+              <h3>Protect Accounts and Devices</h3>
+              <span class="count muted">5 lessons</span>
+            </a>
           </li>
           <li>
-            <h3><a href="learn.html#vigilant">Stay Vigilant</a></h3>
-            <p>How to spot pressure, check a message and warn others.</p>
+            <a class="topic" href="learn.html#vigilant">
+              <span class="muted">4</span>
+              <h3>Stay Vigilant</h3>
+              <span class="count muted">4 lessons</span>
+            </a>
           </li>
         </ul>
       </section>
 
       <section aria-labelledby="myth-heading">
-        <h2 id="myth-heading">Myth of the moment</h2>
-        <h3>"When I watch a video, the creator gets the money I spent on data."</h3>
-        <p><strong>Myth.</strong> Your bundle pays your operator, not the YouTuber.</p>
-        <p><a href="myths.html#video-data">Find out why</a></p>
+        <h2 id="myth-heading">Myth or truth?</h2>
+        <div class="box box-soft">
+          <h3>"A VPN gives you free internet."</h3>
+          <a class="button" href="myths.html#free-vpn">See the answer</a>
+        </div>
       </section>
     </main>
 
     <footer>
-      <p>Made by TDK. <a href="about.html">About this site</a></p>
+      <p><a href="learn.html">Learn</a> · <a href="myths.html">Myths and Truths</a> · <a href="help.html">Get Help</a> · <a href="about.html">About</a></p>
+      <p>Last updated: <time datetime="2026-12-27">December 27, 2026</time></p>
     </footer>
   </body>
 </html>
