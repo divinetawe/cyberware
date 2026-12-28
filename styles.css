@@ -308,3 +308,27 @@ header .button {
 .lesson .muted {
   font-size: 0.875rem;
 }
+
+/* Lessons that are ready to open */
+.choice strong {
+  display: block;
+  font-weight: 700;
+}
+
+.choice .muted {
+  font-size: 0.875rem;
+  font-weight: 400;
+}
+
+/* Hidden answers in lessons */
+.answer summary {
+  cursor: pointer;
+}
+
+.answer summary::-webkit-details-marker {
+  display: none;
+}
+
+.answer p {
+  margin: 1rem 0 0;
+}
