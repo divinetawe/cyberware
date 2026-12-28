@@ -179,6 +179,7 @@ header .button {
   text-decoration: none;
 }
 
+.topic h2,
 .topic h3 {
   margin: 0 0 0.75rem;
   font-size: 1rem;
@@ -275,4 +276,35 @@ header .button {
 
 .box > p:last-child {
   margin-bottom: 0;
+}
+
+/* Path back, above a page title */
+.crumbs {
+  margin: 0 0 0.75rem;
+  font-size: 0.875rem;
+}
+
+/* Lesson list */
+.lessons {
+  margin: 1.5rem 0;
+  padding: 0;
+  list-style: none;
+}
+
+.lesson {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 0.5rem;
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--ink);
+}
+
+.lesson strong {
+  display: block;
+}
+
+.lesson .muted {
+  font-size: 0.875rem;
 }
