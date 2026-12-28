@@ -9,22 +9,26 @@
   </head>
   <body>
     <header>
-      <a href="index.html">CyberWare</a>
-      <nav aria-label="Main">
-        <ul>
-          <li><a href="learn.html">Learn</a></li>
-          <li><a href="myths.html" aria-current="page">Myths and Truths</a></li>
-          <li><a href="help.html">Get Help</a></li>
-          <li><a href="about.html">About</a></li>
-        </ul>
-      </nav>
+      <details class="menu">
+        <summary aria-label="Menu">&#9776;</summary>
+        <nav aria-label="Main">
+          <ul>
+            <li><a href="learn.html">Learn</a></li>
+            <li><a href="myths.html">Myths and Truths</a></li>
+            <li><a href="help.html">Get Help</a></li>
+            <li><a href="about.html">About</a></li>
+          </ul>
+        </nav>
+      </details>
+      <a class="brand" href="index.html">CyberWare</a>
+      <a class="button button-dark" href="help.html">Get help</a>
     </header>
 
     <main>
       <h1>Myths and Truths</h1>
       <p>Things people often say about the internet, checked and explained.</p>
 
-      <article id="free-vpn" aria-labelledby="free-vpn-heading">
+      <article class="box" id="free-vpn" aria-labelledby="free-vpn-heading">
         <h2 id="free-vpn-heading">"A VPN gives you free internet."</h2>
         <p><strong>Myth.</strong> If it's free, ask what you're paying with.</p>
         <h3>What really happens</h3>
@@ -36,7 +40,7 @@
         <p>Source: <a href="https://thehackernews.com/2026/07/study-of-281-free-android-vpn-apps.html">The Hacker News, July 2026</a></p>
       </article>
 
-      <article id="video-data" aria-labelledby="video-data-heading">
+      <article class="box" id="video-data" aria-labelledby="video-data-heading">
         <h2 id="video-data-heading">"When I watch a video, the creator gets the money I spent on data."</h2>
         <p><strong>Myth.</strong> Your bundle pays your operator, not the YouTuber.</p>
         <h3>What really happens</h3>
@@ -48,9 +52,9 @@
         <p>Source: <a href="https://support.google.com/youtube/answer/72902">YouTube Help</a></p>
       </article>
     </main>
-
     <footer>
-      <p>Made by TDK. <a href="about.html">About this site</a></p>
+      <p><a href="learn.html">Learn</a> · <a href="myths.html">Myths and Truths</a> · <a href="help.html">Get Help</a> · <a href="about.html">About</a></p>
+      <p>Last updated: <time datetime="2026-12-27">December 27, 2026</time></p>
     </footer>
   </body>
 </html>

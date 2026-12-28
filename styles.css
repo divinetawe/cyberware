@@ -150,6 +150,10 @@ header .button {
   background: var(--soft);
 }
 
+.box + .box {
+  margin-top: 1rem;
+}
+
 .box h3 {
   margin: 0 0 0.75rem;
   font-size: 1rem;
