@@ -12,7 +12,6 @@
   },
   "keywords": [],
   "author": "",
-  "license": "ISC",
   "type": "commonjs",
   "bugs": {
     "url": "https://github.com/divinetawe/cyberware/issues"
@@ -20,5 +19,6 @@
   "homepage": "https://github.com/divinetawe/cyberware#readme",
   "devDependencies": {
     "typescript": "^7.1.2"
-  }
+  },
+  "private": true
 }
