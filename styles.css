@@ -188,3 +188,51 @@ header .button {
   margin-top: auto;
   font-size: 0.875rem;
 }
+
+/* Myth cards */
+.myth summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin: -1rem;
+  padding: 1rem;
+  list-style: none;
+  cursor: pointer;
+}
+
+.myth summary::-webkit-details-marker {
+  display: none;
+}
+
+.myth summary::after {
+  content: "+";
+  font-size: 1.5rem;
+  line-height: 1;
+}
+
+.myth[open] summary::after {
+  content: "\2212";
+}
+
+.myth h2 {
+  margin: 0;
+  font-size: 1.125rem;
+}
+
+.myth h3 {
+  margin: 1rem 0 0.25rem;
+}
+
+.myth p {
+  margin: 0 0 0.75rem;
+}
+
+.myth .verdict {
+  display: inline-block;
+  margin: 0.75rem 0;
+  padding: 0.25rem 0.75rem;
+  background: var(--ink);
+  color: var(--paper);
+  font-weight: 700;
+}
