@@ -5,92 +5,49 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="What to do first when something goes wrong online.">
     <title>Get Help | CyberWare</title>
+    <link rel="stylesheet" href="styles.css">
   </head>
   <body>
     <header>
-      <a href="index.html">CyberWare</a>
-      <nav aria-label="Main">
-        <ul>
-          <li><a href="learn.html">Learn</a></li>
-          <li><a href="myths.html">Myths and Truths</a></li>
-          <li><a href="help.html" aria-current="page">Get Help</a></li>
-          <li><a href="about.html">About</a></li>
-        </ul>
-      </nav>
+      <details class="menu">
+        <summary aria-label="Menu">&#9776;</summary>
+        <nav aria-label="Main">
+          <ul>
+            <li><a href="learn.html">Learn</a></li>
+            <li><a href="myths.html">Myths and Truths</a></li>
+            <li><a href="help.html">Get Help</a></li>
+            <li><a href="about.html">About</a></li>
+          </ul>
+        </nav>
+      </details>
+      <a class="brand" href="index.html">CyberWare</a>
+      <a class="button button-dark" href="help.html">Get help</a>
     </header>
 
     <main>
-      <h1>Get Help</h1>
-      <p>Take a breath. It's not your fault, and there are steps you can take now. If you're a teenager, tell a parent or trusted adult early.</p>
+      <h1>What happened?</h1>
+      <p class="muted">Take a breath. Choose your problem to see what to do.</p>
 
-      <nav aria-label="Choose your problem">
-        <h2>Choose your problem</h2>
-        <ul>
-          <li><a href="#bad-link">I clicked a bad link</a></li>
-          <li><a href="#whatsapp">My WhatsApp was taken over</a></li>
-          <li><a href="#other">Something else happened</a></li>
-          <li><a href="#contacts">Who to contact</a></li>
-        </ul>
-      </nav>
+      <ul class="choices">
+        <li><a class="choice" href="help-whatsapp.html">My WhatsApp was taken over</a></li>
+        <li><a class="choice" href="help-general.html">My email or social account was hacked</a></li>
+        <li><a class="choice" href="help-general.html">I lost money, or my card or MoMo is at risk</a></li>
+        <li><a class="choice" href="help-general.html">My phone was lost or stolen</a></li>
+        <li><a class="choice" href="help-bad-link.html">I clicked a bad link</a></li>
+        <li><a class="choice" href="help-general.html">Someone is threatening or impersonating me</a></li>
+      </ul>
 
-      <section id="bad-link" aria-labelledby="bad-link-heading">
-        <h2 id="bad-link-heading">I clicked a bad link</h2>
-        <p>Clicking alone usually shares very little. What matters is what you did next.</p>
-        <h3>Do this now</h3>
-        <ul>
-          <li><strong>I only clicked:</strong> close the page. Don't type or download anything.</li>
-          <li><strong>I entered a mobile money PIN or card details:</strong> call your operator (such as MTN or Orange) or bank now and ask them to block the account or card. If you can't get through, go to the nearest office.</li>
-          <li><strong>I entered a password:</strong> change it now in the official app or website, not through the link.</li>
-          <li><strong>I installed something:</strong> turn off data and Wi-Fi, then uninstall the app. Change your passwords from another device.</li>
-        </ul>
-        <h3>Tell someone</h3>
-        <ul>
-          <li>Tell a parent or trusted adult, especially if it's their phone or money.</li>
-          <li>If your account was taken over, warn friends another way, such as a call or a mutual friend.</li>
-        </ul>
-        <h3>Secure it</h3>
-        <ul>
-          <li>Change the password anywhere else you used it.</li>
-          <li>Update your security questions and turn on two-step verification.</li>
-        </ul>
-        <h3>Report it</h3>
-        <ul>
-          <li>Don't ask the sender to prove the message is real. Call the company on a number you already trust, or visit an office.</li>
-          <li>Take screenshots, then block and report the sender.</li>
-          <li><a href="#contacts">Report it to CIRT</a>.</li>
-        </ul>
+      <!-- TODO before launch: call every number on this page and add a "last checked" date. -->
+      <section class="box box-soft" aria-labelledby="talk-heading">
+        <h2 id="talk-heading">Not sure, or need to talk?</h2>
+        <p>Tell a parent or an adult you trust. You can also call CIRT, the national cyber incident team.</p>
+        <a class="button" href="tel:8202">Call 8202 (free)</a>
       </section>
 
-      <section id="whatsapp" aria-labelledby="whatsapp-heading">
-        <h2 id="whatsapp-heading">My WhatsApp was taken over</h2>
-        <ol>
-          <li>Open WhatsApp on your phone and sign in again with your number.</li>
-          <li>Enter the 6-digit code sent to you. This logs out everyone else using your account.</li>
-          <li>If it asks for a PIN you didn't set, wait 7 days and try again. The other person is already logged out.</li>
-          <li>Warn your contacts, in case they received messages asking for money.</li>
-          <li>Once you're back in, turn on two-step verification.</li>
-        </ol>
-        <p><strong>Never share the 6-digit code with anyone.</strong> Don't block your SIM if you still have it, because you need your number to receive the code.</p>
-        <p>Source: <a href="https://faq.whatsapp.com/1131652977717250/">WhatsApp Help Center</a></p>
-      </section>
-
-      <section id="other" aria-labelledby="other-heading">
-        <h2 id="other-heading">Something else happened</h2>
-        <p>These steps help with most problems, including a hacked account, lost money, a lost phone or threats.</p>
-        <ol>
-          <li>If money is involved, contact your mobile money operator or bank and ask about blocking the account or card.</li>
-          <li>Change your PIN and any exposed passwords. Open the official app yourself, never a link someone sent.</li>
-          <li>Save screenshots, numbers, dates and transaction IDs.</li>
-          <li>Warn contacts who might receive messages from your account.</li>
-          <li>Report the account in the app, then to CIRT. If you lost money or feel threatened, go to the police too.</li>
-        </ol>
-      </section>
-
-      <!-- TODO before launch: call every number below and add a "last checked" date. -->
       <section id="contacts" aria-labelledby="contacts-heading">
-        <h2 id="contacts-heading">Who to contact in Cameroon</h2>
+        <h2 id="contacts-heading">Other contacts in Cameroon</h2>
         <ul>
-          <li><strong>CIRT, the national cyber incident team:</strong> <a href="tel:8202">8202</a> (free) or <a href="mailto:alerts@cirt.antic.cm">alerts@cirt.antic.cm</a></li>
+          <li><strong>CIRT by email:</strong> <a href="mailto:alerts@cirt.antic.cm">alerts@cirt.antic.cm</a></li>
           <li><strong>MTN:</strong> <a href="tel:8787">8787</a> (free)</li>
           <li><strong>Orange Money scam reporting:</strong> dial #150*60#</li>
         </ul>
@@ -98,7 +55,8 @@
     </main>
 
     <footer>
-      <p>Made by TDK. <a href="about.html">About this site</a></p>
+      <p><a href="learn.html">Learn</a> · <a href="myths.html">Myths and Truths</a> · <a href="help.html">Get Help</a> · <a href="about.html">About</a></p>
+      <p>Last updated: <time datetime="2026-12-27">December 27, 2026</time></p>
     </footer>
   </body>
 </html>

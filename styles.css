@@ -1,0 +1,310 @@
+/* Colors: change these for dark mode later */
+:root {
+  --ink: #111;
+  --paper: #fff;
+  --muted: #555;
+  --soft: #f0f0f0;
+}
+
+/* Base */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  max-width: 40rem;
+  margin: 0 auto;
+  color: var(--ink);
+  background: var(--paper);
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+}
+
+h1, h2, h3 {
+  line-height: 1.25;
+}
+
+h1 {
+  margin: 0 0 0.75rem;
+  font-size: 1.75rem;
+}
+
+h2 {
+  margin: 2rem 0 0.75rem;
+  font-size: 1.25rem;
+}
+
+a {
+  color: inherit;
+}
+
+a:focus-visible,
+summary:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 3px;
+}
+
+.muted {
+  color: var(--muted);
+}
+
+/* Header and menu */
+header {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.5rem 1rem;
+  border-bottom: 1px solid var(--ink);
+}
+
+.brand {
+  margin-right: auto;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.menu summary {
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border: 1px solid var(--ink);
+  font-size: 1.25rem;
+  list-style: none;
+  cursor: pointer;
+}
+
+.menu summary::-webkit-details-marker {
+  display: none;
+}
+
+.menu nav {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  z-index: 1;
+  background: var(--paper);
+  border-bottom: 1px solid var(--ink);
+}
+
+.menu ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.menu li a {
+  display: block;
+  padding: 0.75rem 1rem;
+  border-top: 1px solid var(--ink);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+/* Page areas */
+main {
+  padding: 1.5rem 1rem 2rem;
+}
+
+footer {
+  padding: 1rem;
+  border-top: 1px solid var(--ink);
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+footer p {
+  margin: 0.25rem 0;
+}
+
+/* Buttons */
+.button {
+  display: block;
+  margin-top: 0.5rem;
+  padding: 0.625rem 1rem;
+  border: 1px solid var(--ink);
+  background: var(--paper);
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+}
+
+.button-dark {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+header .button {
+  margin-top: 0;
+}
+
+/* Boxes */
+.box {
+  padding: 1rem;
+  border: 1px solid var(--ink);
+}
+
+.box-soft {
+  background: var(--soft);
+}
+
+.box + .box {
+  margin-top: 1rem;
+}
+
+.box h3 {
+  margin: 0 0 0.75rem;
+  font-size: 1rem;
+}
+
+/* Topic cards */
+.topics {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.topic {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 8.5rem;
+  padding: 0.75rem;
+  border: 1px solid var(--ink);
+  text-decoration: none;
+}
+
+.topic h2,
+.topic h3 {
+  margin: 0 0 0.75rem;
+  font-size: 1rem;
+}
+
+.topic .count {
+  margin-top: auto;
+  font-size: 0.875rem;
+}
+
+/* Myth cards */
+.myth summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin: -1rem;
+  padding: 1rem;
+  list-style: none;
+  cursor: pointer;
+}
+
+.myth summary::-webkit-details-marker {
+  display: none;
+}
+
+.myth summary::after {
+  content: "+";
+  font-size: 1.5rem;
+  line-height: 1;
+}
+
+.myth[open] summary::after {
+  content: "\2212";
+}
+
+.myth h2 {
+  margin: 0;
+  font-size: 1.125rem;
+}
+
+.myth h3 {
+  margin: 1rem 0 0.25rem;
+}
+
+.myth p {
+  margin: 0 0 0.75rem;
+}
+
+.myth .verdict {
+  display: inline-block;
+  margin: 0.75rem 0;
+  padding: 0.25rem 0.75rem;
+  background: var(--ink);
+  color: var(--paper);
+  font-weight: 700;
+}
+
+/* Problem list */
+.choices {
+  margin: 1.5rem 0;
+  padding: 0;
+  list-style: none;
+}
+
+.choice {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  min-height: 3.5rem;
+  margin-top: 0.5rem;
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--ink);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.choice::after {
+  content: "\203A";
+  font-size: 1.5rem;
+  line-height: 1;
+}
+
+/* Text inside boxes */
+.box > h2 {
+  margin: 0 0 0.5rem;
+  font-size: 1.125rem;
+}
+
+.box > p {
+  margin: 0 0 0.75rem;
+}
+
+.box > p:last-child {
+  margin-bottom: 0;
+}
+
+/* Path back, above a page title */
+.crumbs {
+  margin: 0 0 0.75rem;
+  font-size: 0.875rem;
+}
+
+/* Lesson list */
+.lessons {
+  margin: 1.5rem 0;
+  padding: 0;
+  list-style: none;
+}
+
+.lesson {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 0.5rem;
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--ink);
+}
+
+.lesson strong {
+  display: block;
+}
+
+.lesson .muted {
+  font-size: 0.875rem;
+}
