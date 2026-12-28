@@ -367,3 +367,19 @@ code {
   outline: 3px solid var(--ink);
   outline-offset: 3px;
 }
+
+/* Share button */
+.share {
+  width: 100%;
+  min-height: 2.75rem;
+  border-radius: 0;
+  color: var(--ink);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.share:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 3px;
+}
