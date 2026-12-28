@@ -6,6 +6,7 @@
     <meta name="description" content="Common claims about the internet, checked and explained.">
     <title>Myths and Truths | CyberWare</title>
     <link rel="stylesheet" href="styles.css">
+    <script src="js/myths.js" defer></script>
   </head>
   <body>
     <header>
@@ -28,7 +29,13 @@
       <h1>Myths and Truths</h1>
       <p>Things people often say about the internet, checked and explained.</p>
 
-      <article class="box" id="free-vpn" aria-labelledby="free-vpn-heading">
+      <div class="filters" role="group" aria-label="Filter by topic">
+        <button type="button" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" data-filter="internet" aria-pressed="false">Internet and data</button>
+        <button type="button" data-filter="money" aria-pressed="false">Money online</button>
+      </div>      
+      
+      <article class="box" data-topic="internet" id="free-vpn" aria-labelledby="free-vpn-heading">
         <details class="myth" open>
           <summary>
             <h2 id="free-vpn-heading">"A VPN gives you free internet."</h2>
@@ -45,7 +52,7 @@
         </details>
       </article>
 
-      <article class="box" id="video-data" aria-labelledby="video-data-heading">
+      <article class="box" data-topic="money" id="video-data" aria-labelledby="video-data-heading">
         <details class="myth">
           <summary>
             <h2 id="video-data-heading">"When I watch a video, the creator gets the money I spent on data."</h2>

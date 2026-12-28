@@ -1,0 +1,24 @@
+{
+  "name": "cyberware",
+  "version": "1.0.0",
+  "description": "A cyber awareness learning hub that helps students understand the internet, protect themselves, and teach others at home. It covers more than scams.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/divinetawe/cyberware.git"
+  },
+  "keywords": [],
+  "author": "",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/divinetawe/cyberware/issues"
+  },
+  "homepage": "https://github.com/divinetawe/cyberware#readme",
+  "devDependencies": {
+    "typescript": "^7.1.2"
+  },
+  "private": true
+}
