@@ -162,7 +162,7 @@ header .button {
 /* Topic cards */
 .topics {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, max(8rem, 40%)), 1fr));
   gap: 0.75rem;
   margin: 0;
   padding: 0;
@@ -382,4 +382,29 @@ code {
 .share:focus-visible {
   outline: 3px solid var(--ink);
   outline-offset: 3px;
+}
+
+/* Skip link: hidden until someone presses Tab */
+.skip {
+  position: absolute;
+  left: -999rem;
+}
+
+.skip:focus {
+  left: 0.5rem;
+  top: 0.5rem;
+  z-index: 2;
+  padding: 0.75rem 1rem;
+  background: var(--ink);
+  color: var(--paper);
+}
+
+/* Let the header wrap when text is very large */
+header {
+  flex-wrap: wrap;
+}
+
+/* Break long words and addresses instead of running off the screen */
+body {
+  overflow-wrap: anywhere;
 }
