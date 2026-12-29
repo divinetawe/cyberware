@@ -26,7 +26,7 @@ After visiting, someone can:
 - **Lesson: Passwords:** how to make and manage strong ones
 - **Lesson: Verify first:** how to check a message, link or caller
 
-All 19 lessons are on the site. See the [content inventory](content.md) for the original plan.
+All 20 lessons are on the site. See the [content inventory](content.md) for the original plan.
 
 ## Status
 
