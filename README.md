@@ -26,11 +26,11 @@ After visiting, someone can:
 - **Lesson: Passwords:** how to make and manage strong ones
 - **Lesson: Verify first:** how to check a message, link or caller
 
-More lessons will follow. See the [content inventory](content.md) for what is drafted and what is missing.
+All 19 lessons are on the site. See the [content inventory](content.md) for the original plan.
 
 ## Status
 
-Planning content. Code has not started.
+Live at https://divinetawe.github.io/cyberware/. Still to come: Privacy and Terms pages, testing with real users, a color theme and a dark mode.
 
 ## About this project
 
