@@ -61,5 +61,3 @@ for (const button of shareButtons) {
 // Open the card that a shared link points to
 const linkedCard = document.getElementById(location.hash.slice(1));
 linkedCard?.querySelector("details")?.setAttribute("open", "");
-
-const lessonCount: number = "twenty";
