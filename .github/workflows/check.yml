@@ -1,0 +1,30 @@
+name: Check the site
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Get the code
+        uses: actions/checkout@v7
+
+      - name: Install Node
+        uses: actions/setup-node@v7
+        with:
+          node-version: 24
+
+      - name: Install TypeScript
+        run: npm ci
+
+      - name: Compile the TypeScript
+        run: npx tsc
+
+      - name: Make sure the js folder is up to date
+        run: git diff --exit-code -- js
