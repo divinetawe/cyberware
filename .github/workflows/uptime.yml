@@ -1,0 +1,19 @@
+name: Is the site up?
+
+on:
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  uptime:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Open the main pages
+        run: |
+          for page in "" help.html learn.html myths.html; do
+            echo "Checking /$page"
+            curl --fail --silent --show-error --retry 3 --max-time 20 --output /dev/null "https://divinetawe.github.io/cyberware/$page"
+          done
